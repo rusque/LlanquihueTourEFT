@@ -1,0 +1,3 @@
+18937777-1,Javier Rusque,Calle Los Alerces 123,Llanquihue,VIP
+23818888-1,Anahí Rusque,Av. Vicente Perez Rosales 456,Puerto Varas,Habitual
+18695555-1,Yiarella Carrasco,Pasaje El Volcan 789,Frutillar,Nuevo
